@@ -31,3 +31,4 @@ dist/
 build/
 
 backend/vectorstore/**
+frontend/executive_report.pdf
