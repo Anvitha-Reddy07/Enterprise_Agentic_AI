@@ -1,0 +1,201 @@
+Ticket_ID,Customer_ID,Region,Issue_Type,Priority,Status,Resolution_Time_Hours,Created_Date
+10001,4174,North,Refund,High,Open,42,14-08-2025
+10002,4507,West,Payment Failure,Low,Open,61,27-03-2026
+10003,1860,North,Payment Failure,Low,Open,22,23-10-2025
+10004,2294,West,Login Issue,High,Escalated,21,30-10-2025
+10005,2130,West,Refund,Medium,Open,70,26-07-2025
+10006,2095,South,Login Issue,Medium,Escalated,1,09-05-2026
+10007,4772,North,Refund,Low,Escalated,5,25-04-2026
+10008,4092,East,Product Damage,High,Open,105,04-03-2026
+10009,2638,East,Delivery Delay,Medium,Open,12,08-04-2026
+10010,3169,North,Delivery Delay,High,In Progress,90,09-02-2026
+10011,1466,East,Delivery Delay,High,Closed,46,22-05-2026
+10012,2238,East,Login Issue,Low,Open,34,26-02-2026
+10013,1330,North,Product Damage,Medium,In Progress,49,20-12-2025
+10014,2482,West,Refund,Low,In Progress,78,08-05-2026
+10015,3135,North,Payment Failure,Medium,Closed,90,01-04-2026
+10016,4444,West,Refund,Medium,Escalated,45,17-09-2025
+10017,4171,East,Payment Failure,Medium,Open,27,22-09-2025
+10018,3919,East,Refund,Medium,Closed,73,03-11-2025
+10019,4735,East,Product Damage,Medium,Open,26,10-02-2026
+10020,1130,South,Payment Failure,High,In Progress,47,14-12-2025
+10021,2685,West,Login Issue,Low,In Progress,86,30-09-2025
+10022,4380,South,Refund,High,Escalated,111,12-05-2026
+10023,1769,South,Refund,Medium,In Progress,56,17-10-2025
+10024,3391,North,Payment Failure,Low,In Progress,94,23-11-2025
+10025,2515,South,Login Issue,Medium,Closed,107,30-01-2026
+10026,4485,North,Login Issue,Low,Open,63,27-06-2025
+10027,3853,North,Product Damage,High,Open,48,12-07-2025
+10028,3433,South,Login Issue,Low,Closed,61,11-07-2025
+10029,2215,West,Login Issue,Low,Escalated,81,23-06-2025
+10030,1955,West,Login Issue,Low,Open,26,10-05-2026
+10031,3324,West,Delivery Delay,Low,In Progress,36,22-11-2025
+10032,2184,West,Product Damage,Low,Open,1,26-11-2025
+10033,1459,West,Refund,Medium,In Progress,8,17-05-2026
+10034,4385,South,Payment Failure,Low,Escalated,113,22-01-2026
+10035,1021,South,Refund,Low,Closed,99,21-06-2025
+10036,3300,East,Product Damage,High,Open,52,03-03-2026
+10037,1747,West,Payment Failure,Low,Closed,79,17-05-2026
+10038,3904,South,Product Damage,High,Open,47,20-08-2025
+10039,4632,East,Login Issue,Medium,In Progress,56,23-09-2025
+10040,1474,West,Payment Failure,Low,Closed,86,10-11-2025
+10041,2082,North,Login Issue,High,Open,14,24-03-2026
+10042,3558,East,Refund,High,In Progress,90,04-05-2026
+10043,4753,South,Refund,Medium,Closed,28,26-02-2026
+10044,3047,North,Payment Failure,Low,Closed,87,09-11-2025
+10045,4547,North,Payment Failure,Low,Open,78,08-02-2026
+10046,3747,North,Product Damage,High,Open,88,21-09-2025
+10047,1975,East,Product Damage,Low,Open,2,30-07-2025
+10048,2806,South,Login Issue,High,In Progress,109,20-10-2025
+10049,1189,North,Payment Failure,Low,Open,26,08-02-2026
+10050,4005,West,Refund,High,Closed,14,03-01-2026
+10051,3734,North,Product Damage,Low,Closed,59,28-08-2025
+10052,4005,North,Product Damage,Medium,Open,56,10-12-2025
+10053,1562,East,Refund,Low,Open,115,08-08-2025
+10054,2899,East,Product Damage,Low,Escalated,7,04-08-2025
+10055,4638,South,Login Issue,Medium,Closed,3,30-09-2025
+10056,2267,West,Payment Failure,Low,In Progress,111,21-04-2026
+10057,3879,East,Refund,Medium,Escalated,23,15-10-2025
+10058,2528,North,Payment Failure,Low,Open,110,23-04-2026
+10059,4202,South,Product Damage,High,Open,107,08-04-2026
+10060,4556,North,Product Damage,High,Closed,111,17-11-2025
+10061,4890,North,Refund,Low,Open,109,17-01-2026
+10062,1646,East,Login Issue,Low,In Progress,18,07-04-2026
+10063,3068,South,Delivery Delay,Low,Closed,38,27-11-2025
+10064,3888,West,Refund,High,Open,99,26-10-2025
+10065,3214,West,Delivery Delay,Low,Closed,115,16-04-2026
+10066,2297,East,Delivery Delay,High,Open,15,06-11-2025
+10067,3435,East,Login Issue,Medium,Open,64,12-06-2025
+10068,1600,South,Delivery Delay,High,Open,89,10-02-2026
+10069,3363,West,Delivery Delay,High,In Progress,119,06-05-2026
+10070,3061,West,Login Issue,Medium,In Progress,101,15-10-2025
+10071,1241,West,Delivery Delay,High,Closed,28,18-06-2025
+10072,3041,North,Delivery Delay,Low,Open,74,01-02-2026
+10073,3824,West,Delivery Delay,Low,Open,39,23-09-2025
+10074,4417,North,Refund,High,In Progress,57,10-01-2026
+10075,3612,South,Refund,Low,Open,17,09-01-2026
+10076,3945,North,Refund,High,In Progress,103,26-06-2025
+10077,2363,South,Login Issue,Low,Open,86,04-06-2025
+10078,3139,West,Product Damage,Low,Closed,90,05-04-2026
+10079,2390,West,Delivery Delay,High,Open,44,10-01-2026
+10080,4003,South,Delivery Delay,Low,Open,25,02-09-2025
+10081,2478,East,Login Issue,High,Escalated,17,25-07-2025
+10082,4499,South,Delivery Delay,Low,In Progress,13,25-04-2026
+10083,3556,East,Refund,Low,Open,84,17-11-2025
+10084,1775,North,Product Damage,Medium,Open,25,01-02-2026
+10085,1034,North,Payment Failure,Medium,Escalated,68,01-04-2026
+10086,3253,North,Delivery Delay,High,Escalated,10,16-06-2025
+10087,4152,West,Refund,Medium,In Progress,67,22-09-2025
+10088,2955,North,Payment Failure,High,Escalated,105,27-10-2025
+10089,2585,East,Product Damage,Medium,Closed,109,28-07-2025
+10090,4943,North,Payment Failure,Low,Escalated,18,11-08-2025
+10091,4459,South,Refund,High,Closed,111,09-09-2025
+10092,4073,South,Payment Failure,High,In Progress,100,25-01-2026
+10093,2021,West,Login Issue,Low,In Progress,111,13-02-2026
+10094,4461,South,Payment Failure,High,In Progress,86,06-01-2026
+10095,3613,East,Delivery Delay,High,In Progress,34,15-08-2025
+10096,2129,North,Delivery Delay,Medium,In Progress,111,29-04-2026
+10097,4843,West,Login Issue,High,Closed,8,08-03-2026
+10098,4893,North,Refund,Low,Closed,40,05-10-2025
+10099,2500,North,Delivery Delay,Medium,In Progress,113,03-10-2025
+10100,1702,East,Product Damage,Medium,Escalated,108,05-05-2026
+10101,3449,South,Delivery Delay,Low,Open,83,08-08-2025
+10102,3777,South,Delivery Delay,Low,In Progress,42,11-04-2026
+10103,2579,North,Refund,Medium,Escalated,41,22-11-2025
+10104,1161,West,Payment Failure,High,Open,101,19-02-2026
+10105,1201,South,Delivery Delay,Medium,In Progress,6,16-01-2026
+10106,2981,West,Login Issue,Low,In Progress,52,06-02-2026
+10107,1995,South,Payment Failure,Medium,Closed,26,25-08-2025
+10108,3317,West,Product Damage,Low,Open,64,19-08-2025
+10109,4934,East,Refund,Medium,Open,98,22-12-2025
+10110,1815,West,Product Damage,High,Escalated,59,21-11-2025
+10111,4342,East,Payment Failure,Medium,Closed,56,27-09-2025
+10112,1455,East,Payment Failure,Medium,Closed,59,29-05-2025
+10113,4533,West,Payment Failure,Low,Closed,109,28-04-2026
+10114,4798,East,Product Damage,Low,Closed,70,25-01-2026
+10115,2275,North,Payment Failure,Low,Open,101,17-07-2025
+10116,2016,East,Product Damage,Medium,Open,33,05-02-2026
+10117,4773,South,Payment Failure,High,In Progress,53,29-04-2026
+10118,3343,West,Login Issue,Low,In Progress,22,23-12-2025
+10119,4796,North,Payment Failure,Low,Closed,21,20-09-2025
+10120,3767,West,Product Damage,Medium,Closed,70,03-12-2025
+10121,4820,South,Delivery Delay,Low,Closed,70,02-06-2025
+10122,1337,South,Payment Failure,High,In Progress,119,02-03-2026
+10123,1878,South,Delivery Delay,High,Escalated,112,03-02-2026
+10124,2076,East,Login Issue,Low,Escalated,4,05-02-2026
+10125,1791,East,Refund,Low,In Progress,94,18-07-2025
+10126,4993,West,Login Issue,Medium,In Progress,75,21-07-2025
+10127,3264,West,Payment Failure,High,In Progress,62,29-01-2026
+10128,1763,North,Delivery Delay,High,In Progress,62,08-06-2025
+10129,3235,North,Delivery Delay,Low,In Progress,94,24-05-2026
+10130,1379,West,Product Damage,Medium,In Progress,95,24-11-2025
+10131,1492,East,Delivery Delay,High,Closed,24,08-10-2025
+10132,4112,South,Product Damage,High,Closed,55,03-02-2026
+10133,2180,West,Refund,Medium,Closed,9,08-05-2026
+10134,3062,North,Payment Failure,Medium,Closed,119,20-07-2025
+10135,4884,East,Product Damage,High,In Progress,3,28-04-2026
+10136,1064,West,Refund,High,Escalated,115,26-12-2025
+10137,4928,West,Delivery Delay,Medium,Open,31,08-08-2025
+10138,4910,East,Delivery Delay,High,In Progress,40,03-02-2026
+10139,3568,West,Refund,Low,Open,101,28-06-2025
+10140,2367,East,Delivery Delay,Low,Escalated,36,14-06-2025
+10141,2152,South,Refund,Medium,Closed,24,11-11-2025
+10142,3027,East,Product Damage,Medium,Escalated,95,09-03-2026
+10143,3695,East,Product Damage,Medium,In Progress,6,01-08-2025
+10144,2495,East,Refund,Low,Closed,66,29-01-2026
+10145,4134,West,Product Damage,High,In Progress,84,04-11-2025
+10146,2162,West,Product Damage,Low,Closed,92,03-06-2025
+10147,2522,East,Product Damage,High,Open,75,26-11-2025
+10148,3640,West,Login Issue,Low,Open,4,15-01-2026
+10149,1391,North,Payment Failure,High,Open,79,19-12-2025
+10150,2698,North,Delivery Delay,Low,Escalated,6,17-04-2026
+10151,1418,West,Login Issue,Medium,In Progress,118,07-03-2026
+10152,3336,West,Product Damage,Low,Escalated,113,10-06-2025
+10153,1378,East,Refund,High,Open,94,28-03-2026
+10154,2796,South,Product Damage,Low,In Progress,102,02-01-2026
+10155,4561,West,Payment Failure,Low,Open,51,19-11-2025
+10156,3278,North,Product Damage,Low,Escalated,62,05-03-2026
+10157,4065,East,Refund,Medium,Escalated,57,21-06-2025
+10158,3088,West,Payment Failure,Low,Escalated,66,02-07-2025
+10159,4099,North,Product Damage,Medium,Open,79,07-11-2025
+10160,3182,North,Payment Failure,Medium,In Progress,75,20-11-2025
+10161,1200,South,Delivery Delay,Low,In Progress,8,16-07-2025
+10162,2863,East,Delivery Delay,Low,Open,26,07-04-2026
+10163,1779,East,Product Damage,Low,In Progress,51,11-09-2025
+10164,3977,South,Payment Failure,High,Open,45,02-06-2025
+10165,4104,South,Refund,Low,In Progress,44,24-01-2026
+10166,4119,East,Product Damage,Medium,Closed,5,10-01-2026
+10167,1502,East,Delivery Delay,Low,Closed,70,17-06-2025
+10168,3454,West,Delivery Delay,High,Escalated,26,05-11-2025
+10169,4645,West,Product Damage,Low,Closed,118,22-01-2026
+10170,2751,South,Payment Failure,High,Closed,68,08-11-2025
+10171,1804,West,Delivery Delay,High,Closed,19,09-04-2026
+10172,3146,North,Payment Failure,Low,Open,84,05-09-2025
+10173,3731,West,Delivery Delay,Medium,Closed,97,13-07-2025
+10174,2895,West,Delivery Delay,High,Closed,20,17-03-2026
+10175,3773,North,Login Issue,Low,Escalated,113,18-04-2026
+10176,2570,South,Delivery Delay,Low,Closed,12,01-05-2026
+10177,1960,North,Refund,Medium,Closed,47,12-07-2025
+10178,4810,West,Product Damage,High,In Progress,1,31-07-2025
+10179,3660,South,Product Damage,High,Escalated,90,07-08-2025
+10180,2485,West,Payment Failure,Low,Escalated,14,31-05-2025
+10181,3690,North,Delivery Delay,Low,Escalated,64,19-01-2026
+10182,4840,North,Refund,Medium,Escalated,38,11-05-2026
+10183,2028,West,Payment Failure,Medium,Escalated,37,27-10-2025
+10184,4289,East,Login Issue,High,Escalated,11,16-01-2026
+10185,1502,East,Payment Failure,High,Open,100,15-07-2025
+10186,3814,North,Payment Failure,Low,Closed,77,22-07-2025
+10187,1397,North,Delivery Delay,High,Escalated,107,03-08-2025
+10188,1870,East,Login Issue,Medium,Closed,3,20-01-2026
+10189,3842,East,Payment Failure,Medium,Closed,33,18-01-2026
+10190,1392,West,Refund,Low,Open,6,15-03-2026
+10191,1206,West,Refund,Medium,Escalated,50,11-01-2026
+10192,2038,East,Product Damage,Medium,In Progress,10,27-07-2025
+10193,2881,West,Login Issue,Medium,Open,5,20-01-2026
+10194,4625,West,Login Issue,Medium,In Progress,23,01-05-2026
+10195,3939,South,Product Damage,Low,Closed,10,10-02-2026
+10196,2484,West,Payment Failure,Low,Closed,44,02-03-2026
+10197,4762,North,Login Issue,High,Open,2,12-02-2026
+10198,4646,West,Refund,Medium,Open,13,27-10-2025
+10199,1863,West,Refund,High,In Progress,40,16-07-2025
+10200,3790,East,Delivery Delay,Low,Escalated,2,20-09-2025

@@ -1,0 +1,201 @@
+Employee_ID,Department,Productivity_Score,Tickets_Handled,Escalation_Count,Work_Mode
+2001,Customer Support,59,84,1,Remote
+2002,HR,68,220,27,Remote
+2003,IT,95,268,27,Hybrid
+2004,HR,83,153,14,Hybrid
+2005,HR,82,85,29,Office
+2006,HR,72,219,4,Hybrid
+2007,Operations,77,202,28,Hybrid
+2008,Operations,81,204,21,Office
+2009,HR,99,29,3,Hybrid
+2010,IT,56,93,19,Hybrid
+2011,Customer Support,78,272,3,Hybrid
+2012,Customer Support,57,147,17,Hybrid
+2013,Finance,50,63,3,Office
+2014,IT,52,30,26,Hybrid
+2015,Operations,73,51,16,Hybrid
+2016,HR,72,292,11,Office
+2017,Finance,57,270,21,Remote
+2018,Customer Support,96,20,16,Office
+2019,Operations,86,203,9,Remote
+2020,Operations,52,286,21,Office
+2021,HR,82,90,0,Office
+2022,Customer Support,77,254,21,Hybrid
+2023,IT,96,274,25,Remote
+2024,Operations,57,121,23,Hybrid
+2025,HR,83,11,26,Remote
+2026,IT,84,141,17,Office
+2027,Customer Support,81,180,17,Office
+2028,Operations,73,219,13,Remote
+2029,IT,63,86,14,Hybrid
+2030,IT,81,227,28,Hybrid
+2031,IT,95,107,11,Hybrid
+2032,Operations,92,277,3,Hybrid
+2033,Operations,65,18,26,Office
+2034,Finance,53,163,2,Office
+2035,Customer Support,86,156,19,Office
+2036,HR,70,112,28,Office
+2037,IT,63,192,11,Office
+2038,Finance,80,102,6,Hybrid
+2039,HR,97,135,28,Hybrid
+2040,Finance,67,297,10,Hybrid
+2041,Operations,56,175,0,Hybrid
+2042,IT,59,187,5,Office
+2043,HR,56,43,14,Office
+2044,HR,82,19,14,Office
+2045,HR,72,8,18,Remote
+2046,HR,70,214,10,Hybrid
+2047,HR,68,165,25,Hybrid
+2048,Finance,97,20,22,Office
+2049,IT,68,112,25,Hybrid
+2050,Operations,85,231,1,Hybrid
+2051,Operations,78,174,13,Office
+2052,Operations,67,38,1,Remote
+2053,Operations,51,255,28,Remote
+2054,Finance,50,251,3,Remote
+2055,Customer Support,96,273,16,Office
+2056,IT,54,145,2,Hybrid
+2057,HR,69,278,12,Office
+2058,Customer Support,60,100,8,Office
+2059,Operations,91,231,6,Hybrid
+2060,Customer Support,51,43,14,Remote
+2061,IT,52,33,22,Remote
+2062,HR,72,249,28,Office
+2063,HR,61,240,28,Remote
+2064,IT,69,189,10,Office
+2065,IT,54,276,19,Office
+2066,Operations,86,240,1,Hybrid
+2067,HR,87,243,14,Hybrid
+2068,Customer Support,79,270,13,Hybrid
+2069,Finance,58,69,19,Office
+2070,Finance,83,181,21,Hybrid
+2071,IT,93,7,10,Remote
+2072,Operations,84,146,26,Remote
+2073,Finance,71,162,2,Office
+2074,HR,93,150,16,Office
+2075,IT,73,297,29,Hybrid
+2076,Customer Support,66,157,11,Office
+2077,IT,59,197,23,Office
+2078,Customer Support,79,77,27,Remote
+2079,IT,95,144,28,Remote
+2080,IT,72,191,20,Hybrid
+2081,IT,81,297,14,Office
+2082,Customer Support,66,65,15,Office
+2083,Customer Support,99,202,4,Remote
+2084,IT,66,299,26,Office
+2085,Finance,63,15,19,Remote
+2086,Operations,58,66,5,Hybrid
+2087,Operations,89,230,18,Remote
+2088,Operations,51,157,24,Office
+2089,Customer Support,94,203,4,Hybrid
+2090,Customer Support,74,56,2,Remote
+2091,Finance,88,264,26,Remote
+2092,Operations,58,63,0,Hybrid
+2093,Operations,71,76,25,Hybrid
+2094,IT,92,152,27,Remote
+2095,Customer Support,95,67,5,Office
+2096,Operations,53,247,14,Remote
+2097,Finance,75,111,1,Hybrid
+2098,Finance,78,230,28,Remote
+2099,Operations,94,222,2,Hybrid
+2100,Customer Support,83,245,16,Hybrid
+2101,Finance,72,263,24,Office
+2102,IT,86,266,23,Hybrid
+2103,Finance,60,9,11,Hybrid
+2104,HR,55,265,17,Office
+2105,HR,67,58,14,Hybrid
+2106,Customer Support,70,51,11,Office
+2107,Operations,91,219,15,Office
+2108,Customer Support,85,181,26,Hybrid
+2109,Customer Support,90,13,7,Hybrid
+2110,Customer Support,87,103,27,Remote
+2111,Customer Support,83,24,13,Office
+2112,IT,66,245,24,Remote
+2113,IT,86,65,16,Hybrid
+2114,Finance,74,182,28,Remote
+2115,HR,87,66,20,Office
+2116,Customer Support,61,149,7,Remote
+2117,Finance,72,220,14,Office
+2118,HR,91,7,26,Hybrid
+2119,Operations,71,164,13,Hybrid
+2120,IT,70,231,17,Office
+2121,HR,76,273,19,Hybrid
+2122,Operations,80,124,6,Hybrid
+2123,HR,55,93,2,Hybrid
+2124,IT,76,72,28,Hybrid
+2125,IT,89,102,11,Office
+2126,Finance,83,271,20,Remote
+2127,Customer Support,61,109,23,Remote
+2128,HR,94,127,27,Hybrid
+2129,HR,56,33,25,Remote
+2130,Operations,59,141,2,Remote
+2131,IT,94,199,19,Hybrid
+2132,HR,66,230,13,Hybrid
+2133,IT,75,174,14,Remote
+2134,HR,70,13,24,Office
+2135,Finance,77,44,29,Hybrid
+2136,Customer Support,95,29,13,Office
+2137,HR,51,265,6,Remote
+2138,IT,92,230,16,Hybrid
+2139,Finance,50,128,29,Office
+2140,HR,85,42,11,Hybrid
+2141,Operations,75,255,19,Remote
+2142,Customer Support,78,180,3,Office
+2143,HR,70,94,8,Remote
+2144,Finance,60,41,5,Remote
+2145,Operations,89,180,15,Hybrid
+2146,Finance,60,288,24,Office
+2147,Finance,85,85,27,Remote
+2148,Operations,98,118,21,Remote
+2149,Finance,88,44,21,Office
+2150,Operations,89,228,20,Remote
+2151,HR,84,119,20,Remote
+2152,Operations,83,190,1,Office
+2153,Operations,96,60,23,Office
+2154,Customer Support,73,44,7,Office
+2155,Operations,71,44,10,Office
+2156,Operations,54,241,12,Hybrid
+2157,HR,82,293,16,Office
+2158,Customer Support,85,266,7,Hybrid
+2159,IT,96,220,20,Hybrid
+2160,HR,69,151,17,Hybrid
+2161,HR,68,172,29,Remote
+2162,IT,84,96,17,Hybrid
+2163,Operations,92,63,13,Hybrid
+2164,Finance,66,63,14,Remote
+2165,Customer Support,94,173,5,Remote
+2166,Finance,92,273,10,Remote
+2167,IT,83,49,12,Office
+2168,HR,58,185,24,Remote
+2169,HR,75,174,0,Remote
+2170,Customer Support,51,195,27,Hybrid
+2171,HR,58,159,5,Remote
+2172,HR,58,192,8,Office
+2173,Customer Support,89,11,7,Remote
+2174,Customer Support,66,137,10,Office
+2175,IT,50,239,21,Remote
+2176,HR,74,49,18,Remote
+2177,HR,92,253,23,Remote
+2178,IT,89,35,8,Remote
+2179,Operations,91,27,16,Office
+2180,Operations,74,164,11,Office
+2181,Operations,88,162,24,Hybrid
+2182,IT,84,43,13,Office
+2183,HR,52,86,14,Remote
+2184,IT,99,262,15,Hybrid
+2185,IT,86,210,21,Hybrid
+2186,Operations,93,81,21,Hybrid
+2187,Finance,93,16,27,Remote
+2188,HR,79,299,19,Office
+2189,Operations,87,228,0,Remote
+2190,Finance,83,17,9,Hybrid
+2191,Finance,61,50,7,Remote
+2192,Customer Support,68,159,17,Remote
+2193,HR,86,117,27,Office
+2194,Finance,93,237,0,Office
+2195,Operations,98,21,1,Hybrid
+2196,Customer Support,66,227,0,Remote
+2197,HR,59,192,0,Remote
+2198,IT,98,167,8,Office
+2199,Operations,96,78,12,Remote
+2200,Finance,61,237,29,Remote
