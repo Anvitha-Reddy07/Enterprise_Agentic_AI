@@ -40,7 +40,7 @@ from rag.rag_agent import ask_rag
 load_dotenv()
 
 llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
+    model="openai/gpt-oss-120b",
     temperature=0
 )
 
